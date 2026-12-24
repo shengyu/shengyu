@@ -1,7 +1,9 @@
 <div align="center">
 
-# Building platforms that empower builders.
+# AI-Native Platform Engineering
 
-☁️ Cloud Platforms & DevOps | 🏗️ Distributed Systems | 📊 FinOps | 🤖 AI Agent
+I build platforms that help developers and AI agents ship software together.
+
+🤖 AI Agents · ☸️ Kubernetes · ⚙️ CI/CD · 🏗️ Distributed Systems · 📊 FinOps
 
 </div>

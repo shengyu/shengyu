@@ -1,6 +1,6 @@
 <div align="center">
 
-# AI-Native Platform Engineering
+# Agent-Native Platform Engineering
 
 I build platforms that help developers and AI agents ship software together.
 
